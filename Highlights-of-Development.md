@@ -1,5 +1,7 @@
 1.Source code is evolved as per TDD.
+
 2. All mandatory requirements are incorporated  with SOLID principles &Design Patterns within time limit
+
 3.Here Strategy pattern is introduced to choose an algorithm from a family of Promotion algorithms
 4.Facade pattern is used to hide the complexities of the Promotion Engine system and provides an interface to the client using which the client can access the system.
 5.Both Product list& offers list are available in a configuration file-JSON
