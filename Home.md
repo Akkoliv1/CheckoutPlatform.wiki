@@ -32,3 +32,13 @@ The promotion engine should be modular to allow for more promotion types to be a
 -Business/Entities/Interface/PromotionStrategies/Repository/Service Layers.
 
 10.Source code is committed to github under a public handle with incremental checkIn
+
+
+# TDD Approach
+
+
+![image](https://user-images.githubusercontent.com/77239436/116289339-08e15580-a7b0-11eb-85c2-e3b6fbd658ef.png)
+
+# Project Structure
+
+![image](https://user-images.githubusercontent.com/77239436/116289942-93c25000-a7b0-11eb-9b54-144659ab4cdf.png)
