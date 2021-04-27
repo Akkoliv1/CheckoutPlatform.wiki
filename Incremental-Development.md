@@ -6,9 +6,9 @@
 
 4.Facade pattern is used to hide the complexities of the Promotion Engine system and provides an interface to the client using which the client can access the system.
 
-5.Both Product list& offers list are available in a configuration file-JSON
+5.Both Product list& offers list are available in a configuration file-JSON. So there is no hardcoding related with Product or offers in source code.
 
-6.There is no hardcoding related with Product or offers in source code.
+6.Probable exceptions are handled
 
 7.There are 2 user interfaces available for testing logic with different sets of data- Unit Test & console.
 
