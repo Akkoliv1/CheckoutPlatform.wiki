@@ -28,10 +28,12 @@ The promotion engine should be modular to allow for more promotion types to be a
 
 8.unit test is with the help of nunit.
 
-9.Assignment is completed with production quality source code in a layered approach
+9.Probable exceptions are handled
+
+10.Assignment is completed with production quality source code in a layered approach
 -Business/Entities/Interface/PromotionStrategies/Repository/Service Layers.
 
-10.Source code is committed to github under a public handle with incremental checkIn
+11.Source code is committed to github under a public handle with incremental checkIn
 
 
 # TDD Approach
