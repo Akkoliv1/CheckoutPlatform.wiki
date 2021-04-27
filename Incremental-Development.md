@@ -1,6 +1,6 @@
 1.Source code is evolved as per TDD.
 
-2. All mandatory requirements are incorporated  with SOLID principles &Design Patterns within time limit
+2.All mandatory requirements are incorporated with SOLID principles &Design Patterns within time limit
 
 3.Here Strategy pattern is introduced to choose an algorithm from a family of Promotion algorithms.
 
@@ -14,8 +14,7 @@
 
 8.unit test is with the help of nunit.
 
-9. Assignment is completed with production quality source code in a layered approach
- 
+9.Assignment is completed with production quality source code in a layered approach
 -Business/Entities/Interface/PromotionStrategies/Repository/Service Layers.
 
-10. Source code is committed to  github under a public handle with incremental checkIn 
+10.Source code is committed to github under a public handle with incremental checkIn
